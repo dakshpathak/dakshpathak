@@ -15,7 +15,7 @@
 - **Built for failure.** Rate limits, outages and interruptions are the normal case, so routing, fallbacks and timeouts are designed in from the start.
 
 ### Stack
-`Python` `FastAPI` `WebSockets` `Pydantic` · `LLM tool calling` `RAG` `ChromaDB` `BM25` `embeddings` `rerankers` `MCP` · `Whisper` `Llama` `GPT-OSS` `Groq` `Ollama` `Hugging Face` · `pytest` `LLM-as-judge` `red-teaming` · `Docker` `GitHub Actions`
+`Python` `FastAPI` `WebSockets` `Pydantic` · `LangChain` `LangGraph` `LLM tool calling` `RAG` `ChromaDB` `BM25` `embeddings` `rerankers` `MCP` · `Whisper` `Llama` `GPT-OSS` `Groq` `Ollama` `Hugging Face` · `pytest` `LLM-as-judge` `red-teaming` · `Docker` `GitHub Actions`
 
 ### Reach me
-[LinkedIn](https://www.linkedin.com/in/dakshpathak07/) · open to AI Engineer and GenAI Engineer roles.
+[LinkedIn](https://www.linkedin.com/in/dakshpathak07/) · [dp.dakshpathak@gmail.com](mailto:dp.dakshpathak@gmail.com) · open to AI Engineer and GenAI Engineer roles.
