@@ -18,4 +18,4 @@
 `Python` `FastAPI` `WebSockets` `Pydantic` · `LLM tool calling` `RAG` `ChromaDB` `BM25` `embeddings` `rerankers` `MCP` · `Whisper` `Llama` `GPT-OSS` `Groq` `Ollama` `Hugging Face` · `pytest` `LLM-as-judge` `red-teaming` · `Docker` `GitHub Actions`
 
 ### Reach me
-[LinkedIn](https://www.linkedin.com/in/dakshpathak07/) · open to AI Engineer / GenAI Engineer roles, and open to relocation.
+[LinkedIn](https://www.linkedin.com/in/dakshpathak07/) · open to AI Engineer and GenAI Engineer roles.
