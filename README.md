@@ -6,8 +6,8 @@
 
 | Project | What it is |
 |---|---|
-| **[Vesper](https://github.com/dakshpathak/vesper)** | A real-time AI voice receptionist for clinics. Streaming speech-to-text, a tool-calling LLM agent that books real appointments, answers from the clinic's documents with **hybrid-search RAG** (BGE embeddings + ChromaDB + BM25, RRF fusion, cross-encoder rerank), interruptible replies, multi-provider fallback with circuit breakers, live human takeover, and an **MCP server** for its tools. Runs on free, open models. |
-| **[Arbiter](https://github.com/dakshpathak/arbiter)** | Regression tests for LLM agents. Scripted and LLM-simulated users, 16 rule checks, LLM-as-judge, a red-team attack pack, RAG grounding checks, and a CI gate that fails the build when agent quality drops. |
+| **[Vesper](https://github.com/dakshpathak/vesper)** | A real-time AI voice receptionist for clinics. Streaming speech-to-text, a tool-calling LLM agent that books real appointments, answers from the clinic's documents with **hybrid-search RAG** (BGE embeddings + ChromaDB + BM25, RRF fusion, cross-encoder rerank), interruptible replies, multi-provider fallback with circuit breakers, live human takeover, and an **MCP server** for its tools. Runs on free, open models. **[Live demo](https://dakshpathak07-vesper.hf.space)** |
+| **[Arbiter](https://github.com/dakshpathak/arbiter)** | Regression tests for LLM agents. Scripted and LLM-simulated users, 16 rule checks, LLM-as-judge, a red-team attack pack, RAG grounding checks, and a CI gate that fails the build when agent quality drops. **[Live report](https://dakshpathak.github.io/arbiter)** |
 
 ### How I work
 - **Evals before vibes.** Every agent change runs against a test suite: tool-call checks, grounding checks, an LLM judge and red-team attacks.
