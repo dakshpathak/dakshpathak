@@ -1,0 +1,21 @@
+## Hi, I'm Daksh 👋
+
+**AI Engineer.** I build LLM systems that hold up in production: agents that take real actions, voice interfaces that respond in real time, and the evaluation that proves they're reliable before users ever see them.
+
+### What I'm building
+
+| Project | What it is |
+|---|---|
+| **[Vesper](https://github.com/dakshpathak/vesper)** | A real-time AI voice receptionist for clinics. Streaming speech-to-text, a tool-calling LLM agent that books real appointments, answers from the clinic's documents with **hybrid-search RAG** (BGE embeddings + ChromaDB + BM25, RRF fusion, cross-encoder rerank), interruptible replies, multi-provider fallback with circuit breakers, live human takeover, and an **MCP server** for its tools. Runs on free, open models. |
+| **[Arbiter](https://github.com/dakshpathak/arbiter)** | Regression tests for LLM agents. Scripted and LLM-simulated users, 16 rule checks, LLM-as-judge, a red-team attack pack, RAG grounding checks, and a CI gate that fails the build when agent quality drops. |
+
+### How I work
+- **Evals before vibes.** Every agent change runs against a test suite: tool-call checks, grounding checks, an LLM judge and red-team attacks.
+- **Grounded or silent.** Agents answer from tools and retrieved passages, and say "I don't know" when nothing relevant is found.
+- **Built for failure.** Rate limits, outages and interruptions are the normal case, so routing, fallbacks and timeouts are designed in from the start.
+
+### Stack
+`Python` `FastAPI` `WebSockets` `Pydantic` · `LLM tool calling` `RAG` `ChromaDB` `BM25` `embeddings` `rerankers` `MCP` · `Whisper` `Llama` `GPT-OSS` `Groq` `Ollama` `Hugging Face` · `pytest` `LLM-as-judge` `red-teaming` · `Docker` `GitHub Actions`
+
+### Reach me
+[LinkedIn](https://www.linkedin.com/in/dakshpathak07/) · open to AI Engineer / GenAI Engineer roles, and open to relocation.
